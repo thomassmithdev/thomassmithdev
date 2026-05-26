@@ -1,15 +1,18 @@
 # Hi, I'm Thomas 👋
 
-I am a Software Engineer focused on building reliable full-stack applications, optimizing backend data systems, and managing automated cloud infrastructure. I enjoy taking messy, complex problems—like real-time video pipelines, heavy scientific datasets, or fleet routing logistics—and turning them into clean, performant code.
+Software Engineer with 4+ years of experience building mission-critical full-stack systems. Proven track record of architecting secure, automated infrastructure and production-grade software. Specializing in Ruby on Rails, React, AWS, Docker, and Terraform to deploy resilient, scalable production environments.
 
 ---
 
-## Core Expertise
-
-* **Languages:** TypeScript, JavaScript, Python, Ruby, Java, C/C++
-* **Frameworks & Runtimes:** React, Node.js, Ruby on Rails, Spring Boot, Angular
-* **Data & Infrastructure:** AWS, Terraform, Docker, PostgreSQL, MySQL, Redis, Git, Linux
-* **Systems & Architecture:** RESTful APIs, OOP Simulation, Information Retrieval, Concurrency Controls
+## Technology
+* **Languages:** Ruby, Python, Javascript, Typescript, C/C++, Java, Bash, SQL
+* **Frameworks & Libraries:** Ruby on Rails, React, Spring Boot, FastAPI, GStreamer, XGBoost, Pandas, Scikit-learn
+* **Cloud & Infrastructure:** AWS (EC2, S3, Fargate, EFS, CloudFront, Route53), Cloudflare, Terraform, Docker
+* **DevOps & CI/CD:** GitLab CI/CD, Bitbucket Pipelines, Git, Linux
+* **Databases:** PostgreSQL, MySQL
+* **Architecture & Design:** Distributed Systems, Embedded Systems, Computer Architecture, Relational Database
+* **Design Concepts & Protocols:** Information Retrieval (Search Engines), Inverted Index Design, RESTful APIs
+* **Tools & Collaboration:** Jira, Confluence
 
 ---
 
@@ -25,7 +28,7 @@ Here are a few of the personal and academic engineering projects I've built to e
 
 ---
 
-## 📬 Connect With Me
+## Connect With Me
 
 * **Email:** hello@tsmithdev.com
 * **LinkedIn:** [linkedin.com/in/thomas-smith-a1ba48408](https://linkedin.com/in/thomas-smith-a1ba48408)
