@@ -1,6 +1,6 @@
 # Hi, I'm Thomas 👋
 
-Software Engineer with 4+ years of experience building mission-critical full-stack systems. Proven track record of architecting secure, automated infrastructure and production-grade software. Specializing in Ruby on Rails, React, AWS, Docker, and Terraform to deploy resilient, scalable production environments.
+Software Engineer with experience building mission-critical full-stack systems. Proven track record of architecting secure, automated infrastructure and production-grade software. Specializing in Ruby on Rails, React, AWS, Docker, and Terraform to deploy resilient, scalable production environments.
 
 ---
 
@@ -31,5 +31,4 @@ Here are a few of the personal and academic engineering projects I've built to e
 ## Connect With Me
 
 * **Email:** hello@tsmithdev.com
-* **LinkedIn:** [linkedin.com/in/thomas-smith-a1ba48408](https://linkedin.com/in/thomas-smith-a1ba48408)
 * **Location:** Missoula, MT (Open to Remote / US-based roles)
